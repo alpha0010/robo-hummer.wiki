@@ -14,5 +14,9 @@ Other Libraries:
   * Used for creating audio output from MIDI (or SKINI) messages
   * Could be used for creating nice output.
   * Ambiguous licensing (?) (some public domain, some "covered by various [unknown] patents")
-
+- [Essentia](https://github.com/MTG/essentia)
+  * Takes a while to install whole library
+  * Parts of the library ([extractors](https://github.com/MTG/essentia/blob/master/doc/sphinxdoc/extractors_out_of_box.rst)) can be used to run analysis (from command line) without needing full library. (Easy to do compute polyphonic tones as well).
+  * C++ with python bindings.
+  * aGPL license
 Core Algorthm:
